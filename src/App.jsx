@@ -9,7 +9,9 @@ import Watchlist from './pages/Watchlist.jsx';
 
 export default function App() {
   const { pathname } = useLocation();
-  useEffect(() => window.scrollTo(0, 0), [pathname]);
+  useEffect(() => {
+  window.scrollTo(0, 0);
+}, [pathname]);
   return (
     <>
       <a className="skip" href="#main">Skip to content</a>
